@@ -1,0 +1,17 @@
+{
+  "name": "dbconnectapp",
+  "version": "1.0.0",
+  "description": "connect mongodb with express",
+  "license": "ISC",
+  "author": "code with ravi",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.2"
+  }
+}
